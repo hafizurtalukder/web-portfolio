@@ -1,11 +1,33 @@
 
+section{
+    width: 100%;
+    height: 400px;
+    padding: 100px;
+}
 .halfwith{
     width: 40%;
     float: left;
-    margin: 5px;
-    padding: 2px;
+    margin: 10px;
+    padding: 5px;
 }
 .halfwith img{
-    width: 100%;
-    height: 600px;
+    width: 80%;
+    height: 400px;
+    /* float:right; */
+}
+.orenge-highlight{
+    color: orange;
+}
+h1{
+    font-size: 50px;
+}
+h2{
+    font-size: 35px;
+}
+h3{
+    font-size: 25px;
+}
+p{
+    font-size: 16px;
+    color: rgb(106, 109, 109);
 }
