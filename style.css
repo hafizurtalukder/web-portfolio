@@ -1,4 +1,10 @@
 
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
 section{
     width: 100%;
     height: 400px;
@@ -30,4 +36,40 @@ h3{
 p{
     font-size: 16px;
     color: rgb(106, 109, 109);
+}
+.hero-top-section{
+    background-image: url(images/back-tophero.png);
+    background-repeat: no-repeat;
+}
+.dream-section{
+    background-image:url(images/bg-dream.png);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+#experience{
+    text-align: center;
+}
+.experience-div{
+    box-shadow: 10px 10px 40px gray;
+    border-radius: 10px;
+    height: 80%;
+}
+#full-experience{
+    border-left: 10px solid;
+    border-image:linear-gradient(360deg, lightsalmon, tomato);
+    border-image-slice: 1;
+}
+#beginner-experience{
+    border-left: 10px solid;
+    border-image:linear-gradient(180deg, blue, cyan);
+    border-image-slice: 1;
+}
+.experience-section{
+    background-image: url(images/bg-experience.png);
+    background-repeat: no-repeat;
+    background-position: left;
+}
+footer p{
+    text-align:center;
+    font-size: 12px;
 }
